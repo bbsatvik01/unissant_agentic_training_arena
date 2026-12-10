@@ -5,7 +5,7 @@ description = "Shared core: boot checks, config, the deterministic scenario engi
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "google-genai==2.25.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "jsonschema==4.26.0",
   "numpy==2.5.3",
   "openinference-instrumentation-google-genai==1.4.10",
